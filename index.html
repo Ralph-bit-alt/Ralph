@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ralph - Portfolio</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Ralph</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="hire-btn">Hire Me</button>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>I'm Raphael</h1>
+                <p class="hero-subtitle">Creative Designer & Developer</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Projects</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">4+</span>
+                        <span class="stat-label">Months Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5+</span>
+                        <span class="stat-label">Happy Clients</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <button class="btn-primary">Hire Me</button>
+                    <button class="btn-secondary">Download CV</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="Images/IMG-20250928-WA0056.jpg" alt="Ralph Profile"
+                    onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="image-placeholder">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+        </div>
+        <div class="social-sidebar">
+            <a href="https://www.facebook.com/share/16kv8mhPwC/" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://x.com/Raphaelife78091?t=g_UWbWyYiWvOrTBkHmFAtw&s=09" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.instagram.com/raphaelabayom9?igsh=MWIyYnMzeXg3bWxjbA==" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/raphael-abayomi-2a1a59375?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Get a project?<br>Let's talk</h2>
+                    <p>I'm a creative designer and developer with passion for creating beautiful and functional digital
+                        experiences.</p>
+                </div>
+                <div class="about-info">
+                    <div class="info-item clickable" onclick="window.open('tel:+2348157418470')">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>+234 8157 418470</h4>
+                            <p>Phone</p>
+                        </div>
+                    </div>
+                    <div class="info-item clickable" onclick="window.open('mailto:aladeniyiraphael514@gmail.com')">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>aladeniyiraphael514@gmail.com</h4>
+                            <p>Email</p>
+                        </div>
+                    </div>
+                    <div class="info-item clickable" id="location-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 id="user-location">Akure, Ondo State</h4>
+                            <p>Address</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="Images/Project-1.png" alt="Project 1"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="project-placeholder">
+                            <i class="fas fa-laptop"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Project 1</h3>
+                        <p>Coding Dashboard</p>
+                        <span class="project-tag">Web Design</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="Images/Project-2.jpeg" alt="Project 2"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="project-placeholder">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Project 2</h3>
+                        <p>E-Commerce Website</p>
+                        <span class="project-tag">App Design</span>
+                    </div>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image">
+                        <img src="Images/Project 3.png" alt="Project 3"
+                            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="project-placeholder">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Project 3</h3>
+                        <p>Fashion Home Website</p>
+                        <span class="project-tag">Full Stack</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills">
+        <div class="container">
+            <h2 class="section-title-white">Technologies I Work With</h2>
+            
+            <!-- Frontend Skills -->
+            <div class="skills-category">
+                <h3 class="skills-category-title">
+                    <i class="fas fa-laptop-code"></i>
+                    Frontend Development
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                        <h4>HTML5</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <h4>CSS3</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <h4>JavaScript</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Backend Skills -->
+            <div class="skills-category">
+                <h3 class="skills-category-title">
+                    <i class="fas fa-server"></i>
+                    Backend Development
+                </h3>
+                <div class="skills-grid">
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fab fa-python"></i>
+                        </div>
+                        <h4>Python</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="78%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h4>Django</h4>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tools & Others -->
+            <div class="skills-category">
+                <h3 class="skills-category-title">
+                    <i class="fas fa-tools"></i>
+                    Tools & Others
+                </h3>
+                <div class="tools-grid">
+                    <div class="tool-item">
+                        <i class="fab fa-git-alt"></i>
+                        <span>Git</span>
+                    </div>
+                    <div class="tool-item">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </div>
+                    <div class="tool-item">
+                        <i class="fas fa-code-branch"></i>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonial Section -->
+    <section class="testimonial">
+        <div class="container">
+            <div class="testimonial-content">
+                <div class="testimonial-image">
+                    <img src="Images/image 4.jpg" alt="Client"
+                        onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user"></i>
+                    </div>
+                </div>
+                <div class="testimonial-text">
+                    <h2>Get a project?<br>Let's talk</h2>
+                    <p>"Working with this professional was an incredible experience. The attention to detail and
+                        creative solutions exceeded all expectations."</p>
+                    <div class="testimonial-author">
+                        <strong>Raphael Abayomi</strong>
+                        <span>CEO, Tech Company</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2>Let's Discuss Projects</h2>
+                    <p>Get in touch with me for your next project</p>
+                    <div class="contact-details">
+                        <div class="contact-item clickable" onclick="window.open('mailto:aladeniyiraphael514@gmail.com')">
+                            <i class="fas fa-envelope"></i>
+                            <span>aladeniyiraphael514@gmail.com</span>
+                        </div>
+                        <div class="contact-item clickable" onclick="window.open('tel:+2348157418470')">
+                            <i class="fas fa-phone"></i>
+                            <span>+234 8157 418470</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">ralph</div>
+                <div class="footer-social">
+                    <a href="https://www.facebook.com/share/16kv8mhPwC/"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://x.com/Raphaelife78091?t=g_UWbWyYiWvOrTBkHmFAtw&s=09"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/raphaelabayom9?igsh=MWIyYnMzeXg3bWxjbA=="><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.linkedin.com/in/raphael-abayomi-2a1a59375?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2025 Ralph. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="Javascript/main.js"></script>
+</body>
+
+</html>
